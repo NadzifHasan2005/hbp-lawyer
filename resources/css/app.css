@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Inria+Serif:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+body{
+  margin: 0;
+  padding: 0;
+}
+
+:root{
+  --gold-color: #FEC234;
+  --secondary-color: #333333;
+  --text-color: #eeeeee;
+  --background-color: #293243;
+  --gold-color-2: #FCA311;
+
+  --inria-font: 'Inria Serif', serif;
+  --opensans-font: 'Open Sans', sans-serif;
+}
+/* Reset dasar */
+*, .button-deskripsi-layanan {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--opensans-font, Arial, sans-serif);
+  background-color: #ffffff;
+}
+
+
+/* Navbar */
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  position: sticky;
+  /* justify-items: center; */ /* Not needed for flex-direction: row */
+  
+  /* Remove 'margin: 10px auto;' because margins don't center absolute elements */
+  height: auto;
+  gap: 1.5cm;
+  
+  top: 0;
+  
+  /* THE FIX FOR CENTERING ABSOLUTE ELEMENTS: */
+  z-index: 999;
+  padding: 12px;
+  /* Cleaned up duplicate/broken syntax from background property */
+  background: #1e2e4f; 
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); /* Ensures safari support */
+    transition: box-shadow 0.3s, background 0.3s;
+  
+}
+nav.scrolled {
+  box-shadow: var(--ambient-shadow) 3px 3px 3px 3px;
+  background: rgba(255, 255, 255, 0.97) transparent;
+}
+.nav-brand{
+  font-family: var(--opensans-font, Arial, sans-serif);
+  font-size: 2rem;
+  color: var(--text-color);
+  font-weight: bold;
+}
+.nav-brand-highlight{
+  color: var(--gold-color);
+}
+
+.nav-link {
+  display: flex;
+  flex: coloumn;
+  gap: 1.5cm;
+}
+.nav-link a{
+  text-decoration: none;
+  color: white;
+  font-family: var(--opensans-font, sans-serif);
+  padding: 10px 15px;
+  transition: 0.2s;
+}
+.nav-link a:hover {
+  color: #ffd700;
+  background-color: rgba(83, 83, 83, 0.3);
+  border-radius: 1em;
+}
+.nav-link .nav-link-home{
+  color: #ffd700;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
