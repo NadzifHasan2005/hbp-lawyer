@@ -35,6 +35,21 @@
 
 ### 🔐 Halaman Admin (Pengelola Konten)
 
+> Login terlebih dahulu sebelum mengakses halaman admin.
+
+| Aksi | URL |
+|---|---|
+| 🔑 Login Admin | [http://localhost:8000/admin/login](http://localhost:8000/admin/login) |
+| 🏠 Dashboard | [http://localhost:8000/admin](http://localhost:8000/admin) |
+
+**Kredensial login default:**
+```
+Email    : admin@hbp.com
+Password : admin123
+```
+
+> ⚠️ Segera ganti password setelah pertama kali login.
+
 #### Manajemen Layanan
 
 | Aksi | URL |
